@@ -1,0 +1,8 @@
+# Basic deployment settings
+name: tarot
+description: "Production deployment"
+projectname: tarot-website
+
+# Custom domain and environment
+hostname: hearu-app
+envfile: .env
